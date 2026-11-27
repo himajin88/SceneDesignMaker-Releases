@@ -1,0 +1,2 @@
+# SceneDesignMaker-Releases
+シーンデザインメーカーの公式配布用リポジトリ
